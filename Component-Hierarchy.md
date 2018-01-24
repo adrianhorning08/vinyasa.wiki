@@ -2,6 +2,6 @@
 
 ## Functional Component Hierarchy
 * Root
-* * App
-* * * Nav Bar
-* * * Side Bar
+* App
+* Nav Bar
+* Side Bar
