@@ -2,6 +2,16 @@
 
 ## Functional Component Hierarchy
 * Root
-* App
-* Nav Bar
-* Side Bar
+  * App
+     * Main Content
+     * Nav Bar
+     * Side Bar
+
+## Session
+* `SessionFormContainer` + `SessionForm`
+
+## Task List
+* `TasksContainer`
+
+## Task
+* `TaskContainer`
