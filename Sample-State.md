@@ -5,7 +5,8 @@
       user_id: 1,
       title: 'Make my fullstack project',
       description: 'Holy crap I need to hurry up and do this',
-      due_date: '2/01/18'
+      due_date: '2/01/18',
+      completed: false
     },
     teams: {
       team_id: 21342,
