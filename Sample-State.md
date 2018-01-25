@@ -1,4 +1,5 @@
-`{
+```javascript
+{
   entities: {
     tasks: {
       user_id: 1,
@@ -27,4 +28,5 @@
       name: 'Justin Rosenstein'
     }
   }
-}`
+}
+```
