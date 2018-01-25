@@ -15,18 +15,18 @@
       team_id: 21342,
       tasks: []
     }
-  }
+  },
   ui: {
     loading: true/false
   }
   errors: {
     login: ["Incorrect username/password combination"]
-  }
+  },
   session: {
     currentUser: {
       id: 1,
       name: 'Justin Rosenstein'
     }
-  }
+  },
 }
 ```
