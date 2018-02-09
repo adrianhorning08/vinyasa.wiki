@@ -3,9 +3,9 @@
 3. Projects (2 days)
    * Users can create projects. The projects will contain all the todos. 
 4. Teams (2 days) 
-   * Users can create and edit teams. 
+   * Users can create.
 5. Tasks (2 days)
-   * Users can create tasks. They can assign tasks to themselves or other users. (or should they just assign it to themselves?) They can view all the tasks they have been assigned.
+   * Users can create and complete tasks. They can assign other users tasks, and they can put tasks into projects. 
 6. Profile
-   * Users can see and update their username and email
+   * Users can see their tasks
 7. Production README (0.5 days)
